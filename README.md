@@ -12,7 +12,7 @@ I like following a product from start to finish: understanding the problem, gath
 
 - Currently: building software for real businesses, from requirements to deployment
 - Learning: AI, Cloud, TypeScript, Python, Java and Data
-- Looking for my first internship in tech
+- Looking for my first role in tech (internship or junior)
 
 ### Interests
 
