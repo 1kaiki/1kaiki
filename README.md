@@ -1,58 +1,52 @@
+<h1 align="center">Kaiki Pereira Mariano</h1>
+
 <p align="center">
-  <img src="assets/comanda.svg" width="460" alt="Comanda impressa: Kaiki Pereira Mariano, desenvolvedor mobile e web em Criciúma. Itens: sistema de gestão para restaurantes, em implantação, e Sinew, app de treino no relógio com coach de IA. Procurando estágio ou vaga júnior.">
+  <b>Mobile & Web Developer</b> · React Native · TypeScript · Firebase<br>
+  Software Engineering student at UNISATC · Criciúma, Brazil
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kaiki-mariano">LinkedIn</a> ·
-  <a href="mailto:kaikipereiramariano@gmail.com">kaikipereiramariano@gmail.com</a> ·
-  <a href="README.en.md">English version</a>
+  <a href="mailto:kaikipereiramariano@gmail.com">Email</a> ·
+  <a href="README.pt-BR.md">Versão em português</a>
 </p>
 
 ---
 
-### O que saiu da cozinha
+### About me
+
+I build apps that people use in their routine. My capstone project is a restaurant management system now being rolled out at a real restaurant, and I use my own strength training app at the gym every week.
+
+I care about the whole path: understanding the problem with the people who will use it, designing the screens, writing the code and testing it before calling it done.
+
+- Studying Software Engineering at UNISATC and holding an IT Technician degree from Colégio SATC
+- Looking for my first role in tech: **internship or junior developer**
+
+### Featured projects
 
 <table>
   <tr>
-    <td width="300" valign="top">
-      <a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante"><img src="https://raw.githubusercontent.com/1kaiki/Sistema-Gestao-Restaurante/main/imagens/capa.jpg" width="300" alt="O sistema no computador do caixa, no tablet da mesa e no celular do garçom"></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante"><img src="https://raw.githubusercontent.com/1kaiki/Sistema-Gestao-Restaurante/main/imagens/capa.jpg" alt="Restaurant management system"></a>
+      <br><b><a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante">Restaurant Management System</a></b>
+      <br>Waiter, cashier, manager and a tablet at each table in one real-time app. Built in a team of two and being rolled out at Restaurante Garcia.
+      <br><br>React Native · Expo · Firebase · 400+ tests
     </td>
-    <td valign="top">
-      <b>Sistema de gestão para restaurantes</b><br>
-      Garçom, caixa, gerente e o tablet da mesa no mesmo app, em tempo real. TCC em dupla, em implantação no Restaurante Garcia.<br><br>
-      Mais de 400 testes automatizados · transação em toda operação com dinheiro · funciona sem internet<br><br>
-      <code>React Native</code> <code>Expo</code> <code>Firebase</code><br>
-      <a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante">Ver a vitrine</a> (código privado)
-    </td>
-  </tr>
-  <tr>
-    <td width="300" valign="top">
-      <a href="https://github.com/1kaiki/Sinew"><img src="https://raw.githubusercontent.com/1kaiki/Sinew/main/docs/screenshots/treino-demo.gif" width="150" alt="Treino no Sinew: série, como foi a série e descanso automático"></a>
-    </td>
-    <td valign="top">
-      <b>Sinew</b><br>
-      O app que eu uso no meu treino. O relógio conduz as séries e o descanso; o celular monta a divisão, guarda o histórico e tem um coach com IA que só sugere o que a pesquisa científica sustenta.<br><br>
-      130+ testes automatizados · CI a cada push · demo no navegador<br><br>
-      <code>TypeScript</code> <code>Expo</code> <code>Zepp OS</code> <code>Cloud Functions</code><br>
-      <a href="https://1kaiki.github.io/Sinew/">Testar a demo</a> · <a href="https://github.com/1kaiki/Sinew">Ver o código</a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/1kaiki/Sinew"><img src="https://raw.githubusercontent.com/1kaiki/Sinew/main/docs/screenshots/inicio.png" width="140" alt="Sinew home screen"></a>
+      <a href="https://github.com/1kaiki/Sinew"><img src="https://raw.githubusercontent.com/1kaiki/Sinew/main/docs/screenshots/treino.png" width="140" alt="Sinew workout screen"></a>
+      <br><b><a href="https://github.com/1kaiki/Sinew">Sinew</a></b>
+      <br>Strength training app: the smartwatch runs the workout and the phone plans training with an AI coach grounded in research.
+      <br><br>TypeScript · Expo · Zepp OS · Cloud Functions · <a href="https://1kaiki.github.io/Sinew/">live demo</a>
     </td>
   </tr>
 </table>
 
-Também no forno: [Orça Obra](https://github.com/1kaiki/Orcamento_Obras), orçamento de obra elétrica que funciona sem internet ([demo](https://1kaiki.github.io/Orcamento_Obras/)), e [Clínica Veterinária](https://github.com/1kaiki/Sistema_ClinicaVeterinaria), em Java com orientação a objetos.
+More: [Orça Obra](https://github.com/1kaiki/Orcamento_Obras), an offline quote builder for electricians ([live demo](https://1kaiki.github.io/Orcamento_Obras/)) · [Veterinary Clinic](https://github.com/1kaiki/Sistema_ClinicaVeterinaria), object-oriented Java
 
-### Como eu trabalho
+### Skills
 
-- **Começo por quem vai usar.** O sistema do restaurante nasceu de conversas com os donos; o Sinew, do meu próprio treino.
-- **Só digo que funciona depois de testar.** Os projetos principais têm testes automatizados e rodam no GitHub Actions a cada push.
-- **Segurança fica no servidor.** Esconder um botão não é proteção: quem pode o quê é conferido nas regras do banco.
-
-### Ferramentas
-
-**No dia a dia:** TypeScript · JavaScript · React Native · Expo · React · Firebase (Firestore, Auth, Cloud Functions) · Git · GitHub Actions · Vitest
-
-**Estudando na faculdade:** Java · Python · SQL e MySQL · dados · IA aplicada
-
-### Agora
-
-Cursando Engenharia de Software na UNISATC e procurando **estágio ou vaga júnior** em desenvolvimento, presencial em Criciúma e região, híbrido ou remoto.
+- **Languages:** TypeScript, JavaScript, Java, Python
+- **Mobile and web:** React Native, Expo, React, HTML, CSS
+- **Back end and data:** Firebase (Firestore, Auth, Cloud Functions), SQL, MySQL
+- **Tools:** Git, GitHub Actions, Vitest, Figma
