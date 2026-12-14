@@ -1,56 +1,58 @@
-<h1 align="center">Hi, I'm Kaiki</h1>
-<p align="center">Software Engineering student · IT Technician · Criciúma, Brazil</p>
-<p align="center"><a href="README.pt-BR.md">Versão em português</a></p>
+<p align="center">
+  <img src="assets/comanda.svg" width="460" alt="Comanda impressa: Kaiki Pereira Mariano, desenvolvedor mobile e web em Criciúma. Itens: sistema de gestão para restaurantes, em implantação, e Sinew, app de treino no relógio com coach de IA. Procurando estágio ou vaga júnior.">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kaiki-mariano">LinkedIn</a> ·
+  <a href="mailto:kaikipereiramariano@gmail.com">kaikipereiramariano@gmail.com</a> ·
+  <a href="README.en.md">English version</a>
+</p>
 
 ---
 
-### About me
+### O que saiu da cozinha
 
-I study Software Engineering at UNISATC and hold an IT Technician degree from Colégio SATC.
+<table>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante"><img src="https://raw.githubusercontent.com/1kaiki/Sistema-Gestao-Restaurante/main/imagens/capa.jpg" width="300" alt="O sistema no computador do caixa, no tablet da mesa e no celular do garçom"></a>
+    </td>
+    <td valign="top">
+      <b>Sistema de gestão para restaurantes</b><br>
+      Garçom, caixa, gerente e o tablet da mesa no mesmo app, em tempo real. TCC em dupla, em implantação no Restaurante Garcia.<br><br>
+      Mais de 400 testes automatizados · transação em toda operação com dinheiro · funciona sem internet<br><br>
+      <code>React Native</code> <code>Expo</code> <code>Firebase</code><br>
+      <a href="https://github.com/1kaiki/Sistema-Gestao-Restaurante">Ver a vitrine</a> (código privado)
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="top">
+      <a href="https://github.com/1kaiki/Sinew"><img src="https://raw.githubusercontent.com/1kaiki/Sinew/main/docs/screenshots/treino-demo.gif" width="150" alt="Treino no Sinew: série, como foi a série e descanso automático"></a>
+    </td>
+    <td valign="top">
+      <b>Sinew</b><br>
+      O app que eu uso no meu treino. O relógio conduz as séries e o descanso; o celular monta a divisão, guarda o histórico e tem um coach com IA que só sugere o que a pesquisa científica sustenta.<br><br>
+      130+ testes automatizados · CI a cada push · demo no navegador<br><br>
+      <code>TypeScript</code> <code>Expo</code> <code>Zepp OS</code> <code>Cloud Functions</code><br>
+      <a href="https://1kaiki.github.io/Sinew/">Testar a demo</a> · <a href="https://github.com/1kaiki/Sinew">Ver o código</a>
+    </td>
+  </tr>
+</table>
 
-I like following a product from start to finish: understanding the problem, gathering requirements, designing the screens and turning it all into an app that actually works.
+Também no forno: [Orça Obra](https://github.com/1kaiki/Orcamento_Obras), orçamento de obra elétrica que funciona sem internet ([demo](https://1kaiki.github.io/Orcamento_Obras/)), e [Clínica Veterinária](https://github.com/1kaiki/Sistema_ClinicaVeterinaria), em Java com orientação a objetos.
 
-- Currently: building software for real businesses, from requirements to deployment
-- Learning: AI, Cloud, TypeScript, Python, Java and Data
-- Looking for my first role in tech (internship or junior)
+### Como eu trabalho
 
-### Interests
+- **Começo por quem vai usar.** O sistema do restaurante nasceu de conversas com os donos; o Sinew, do meu próprio treino.
+- **Só digo que funciona depois de testar.** Os projetos principais têm testes automatizados e rodam no GitHub Actions a cada push.
+- **Segurança fica no servidor.** Esconder um botão não é proteção: quem pode o quê é conferido nas regras do banco.
 
-- AI-powered applications
-- Mobile and web development
-- Java, Python and data
-- UX/UI design and prototyping in Figma
-- Requirements engineering and product management
+### Ferramentas
 
-### Tech stack
+**No dia a dia:** TypeScript · JavaScript · React Native · Expo · React · Firebase (Firestore, Auth, Cloud Functions) · Git · GitHub Actions · Vitest
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**Estudando na faculdade:** Java · Python · SQL e MySQL · dados · IA aplicada
 
-### Featured projects
+### Agora
 
-**Restaurant Management System**
-Real-time app connecting waiters, cashier, manager, kitchen, bar and a tablet at each table, with printed kitchen tickets, offline support and 400+ automated tests. Currently being rolled out at a real restaurant.
-`React Native` · `Expo` · `Firebase` · [View project](https://github.com/1kaiki/Sistema-Gestao-Restaurante)
-
-**Sinew**
-Strength training app in two parts: a smartwatch app (Amazfit, Zepp OS) that runs the workout at the gym, and a phone app that plans training, tracks progress and has an AI coach grounded in scientific sources.
-`TypeScript` · `Expo` · `Cloud Functions` · `AI` · [View project](https://github.com/1kaiki/Sinew)
-
-**Orça Obra**
-Installable web app (PWA) that helps electricians price commercial jobs, generate client proposals and export to Excel and PDF. Works offline.
-`React` · `TypeScript` · `PWA` · [Try it live](https://1kaiki.github.io/Orcamento_Obras/) · [View project](https://github.com/1kaiki/Orcamento_Obras)
-
-### Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kaiki-mariano)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kaikipereiramariano@gmail.com)
+Cursando Engenharia de Software na UNISATC e procurando **estágio ou vaga júnior** em desenvolvimento, presencial em Criciúma e região, híbrido ou remoto.
