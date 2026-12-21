@@ -20,7 +20,6 @@ Desenvolvo aplicativos que as pessoas usam na rotina. Meu TCC é um sistema de g
 Gosto de acompanhar o caminho inteiro: entender o problema com quem vai usar, desenhar as telas, escrever o código e testar antes de dizer que está pronto.
 
 - Cursando Engenharia de Software na UNISATC e técnico em Informática pelo Colégio SATC
-- Procurando minha primeira oportunidade na área: **estágio ou desenvolvedor júnior**
 
 ### Projetos em destaque
 
